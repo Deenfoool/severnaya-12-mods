@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "severnaya12",
+  "version": "${version}",
+  "name": "Severnaya-12",
+  "description": "Singleplayer polar station prototype and BDEngine scene pipeline.",
+  "authors": ["Deenfoool"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.deenfoool.severnaya12.Severnaya12Mod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
